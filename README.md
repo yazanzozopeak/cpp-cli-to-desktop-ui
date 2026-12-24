@@ -6,9 +6,9 @@ A reusable agent skill for wrapping an existing C++ CLI without changing its cor
 
 The skill asks the user whether to preserve their current interface or preview compatible public ZoZoPeak designs. It never forces a new skin or treats web designs as native widget code. See `references/optional-design-catalog.md`.
 
-## Download the complete package
+## Layout
 
-Download `cpp-cli-to-desktop-ui-public.zip` from this repository and extract it first. The ZIP includes the full `fixtures/`, `tests/`, and `references/` directories, along with the instructions, license, and test record. Run the commands from that extracted folder. The standalone `SKILL.md` is provided for review; use the complete archive to install or run it.
+The `fixtures/`, `tests/` and `references/` folders are included in the repository, so clone it and run the commands from its root. `cpp-cli-to-desktop-ui-public.zip` is the earlier packaged snapshot.
 
 ## Start
 
